@@ -42,8 +42,8 @@ Clone o repositório:
 Navegue até a pasta do projeto:
 ```bash
 cd nome-do-repositorio
-Execute o programa:
 ```
+Execute o programa:
 ```bash
 python main.py
 ```
